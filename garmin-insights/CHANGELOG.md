@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/twostone/garmin-insights/compare/v0.6.1...v0.6.2) (2026-12-03)
+
+
+### Behoben
+
+* **app:** nosniff auch für statische Dateien senden ([#31](https://github.com/twostone/garmin-insights/issues/31)) ([4883b36](https://github.com/twostone/garmin-insights/commit/4883b36c60a7e12500bdcebcb57e71285b0e4784))
+
 ## [0.6.1](https://github.com/twostone/garmin-insights/compare/v0.6.0...v0.6.1) (2026-11-05)
 
 
